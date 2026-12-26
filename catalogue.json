@@ -1,0 +1,825 @@
+{
+    "name": "Marvel Complete Release Timeline",
+    "version": "2.1.0",
+    "entries": [
+        {
+            "id": "tt0371746",
+            "type": "movie",
+            "name": "Iron Man",
+            "date": "2008-05-02",
+            "continuity": "MCU",
+            "phase": 1
+        },
+        {
+            "id": "tt0800080",
+            "type": "movie",
+            "name": "The Incredible Hulk",
+            "date": "2008-06-13",
+            "continuity": "MCU",
+            "phase": 1
+        },
+        {
+            "id": "tt1228705",
+            "type": "movie",
+            "name": "Iron Man 2",
+            "date": "2010-05-07",
+            "continuity": "MCU",
+            "phase": 1
+        },
+        {
+            "id": "tt0800369",
+            "type": "movie",
+            "name": "Thor",
+            "date": "2011-05-06",
+            "continuity": "MCU",
+            "phase": 1
+        },
+        {
+            "id": "tt0458339",
+            "type": "movie",
+            "name": "Captain America: The First Avenger",
+            "date": "2011-07-22",
+            "continuity": "MCU",
+            "phase": 1
+        },
+        {
+            "id": "tt2011118",
+            "type": "movie",
+            "name": "Marvel One-Shot: The Consultant",
+            "date": "2011-09-13",
+            "continuity": "Marvel One-Shot"
+        },
+        {
+            "id": "tt2011109",
+            "type": "movie",
+            "name": "Marvel One-Shot: A Funny Thing Happened on the Way to Thor's Hammer",
+            "date": "2011-10-25",
+            "continuity": "Marvel One-Shot"
+        },
+        {
+            "id": "tt0848228",
+            "type": "movie",
+            "name": "The Avengers",
+            "date": "2012-05-04",
+            "continuity": "MCU",
+            "phase": 1
+        },
+        {
+            "id": "tt2247732",
+            "type": "movie",
+            "name": "Marvel One-Shot: Item 47",
+            "date": "2012-09-25",
+            "continuity": "Marvel One-Shot"
+        },
+        {
+            "id": "tt1300854",
+            "type": "movie",
+            "name": "Iron Man 3",
+            "date": "2013-05-03",
+            "continuity": "MCU",
+            "phase": 2
+        },
+        {
+            "id": "tt3067038",
+            "type": "movie",
+            "name": "Marvel One-Shot: Agent Carter",
+            "date": "2013-09-03",
+            "continuity": "Marvel One-Shot"
+        },
+        {
+            "id": "tt2364582",
+            "type": "series",
+            "name": "Agents of S.H.I.E.L.D. — Season 1",
+            "date": "2013-09-24",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt1981115",
+            "type": "movie",
+            "name": "Thor: The Dark World",
+            "date": "2013-11-08",
+            "continuity": "MCU",
+            "phase": 2
+        },
+        {
+            "id": "tt3438640",
+            "type": "movie",
+            "name": "Marvel One-Shot: All Hail the King",
+            "date": "2014-02-25",
+            "continuity": "Marvel One-Shot"
+        },
+        {
+            "id": "tt1843866",
+            "type": "movie",
+            "name": "Captain America: The Winter Soldier",
+            "date": "2014-04-04",
+            "continuity": "MCU",
+            "phase": 2
+        },
+        {
+            "id": "tt2015381",
+            "type": "movie",
+            "name": "Guardians of the Galaxy",
+            "date": "2014-08-01",
+            "continuity": "MCU",
+            "phase": 2
+        },
+        {
+            "id": "tt2364582",
+            "type": "series",
+            "name": "Agents of S.H.I.E.L.D. — Season 2",
+            "date": "2014-09-23",
+            "season": 2,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt3475734",
+            "type": "series",
+            "name": "Agent Carter — Season 1",
+            "date": "2015-01-06",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt3322312",
+            "type": "series",
+            "name": "Daredevil — Season 1",
+            "date": "2015-04-10",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt2395427",
+            "type": "movie",
+            "name": "Avengers: Age of Ultron",
+            "date": "2015-05-01",
+            "continuity": "MCU",
+            "phase": 2
+        },
+        {
+            "id": "tt0478970",
+            "type": "movie",
+            "name": "Ant-Man",
+            "date": "2015-07-17",
+            "continuity": "MCU",
+            "phase": 2
+        },
+        {
+            "id": "tt2364582",
+            "type": "series",
+            "name": "Agents of S.H.I.E.L.D. — Season 3",
+            "date": "2015-09-29",
+            "season": 3,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt2357547",
+            "type": "series",
+            "name": "Jessica Jones — Season 1",
+            "date": "2015-11-20",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt3475734",
+            "type": "series",
+            "name": "Agent Carter — Season 2",
+            "date": "2016-01-19",
+            "season": 2,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt3322312",
+            "type": "series",
+            "name": "Daredevil — Season 2",
+            "date": "2016-03-18",
+            "season": 2,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt3498820",
+            "type": "movie",
+            "name": "Captain America: Civil War",
+            "date": "2016-05-06",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt2364582",
+            "type": "series",
+            "name": "Agents of S.H.I.E.L.D. — Season 4",
+            "date": "2016-09-20",
+            "season": 4,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt3322314",
+            "type": "series",
+            "name": "Luke Cage — Season 1",
+            "date": "2016-09-30",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt1211837",
+            "type": "movie",
+            "name": "Doctor Strange",
+            "date": "2016-11-04",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt3322310",
+            "type": "series",
+            "name": "Iron Fist — Season 1",
+            "date": "2017-03-17",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt3896198",
+            "type": "movie",
+            "name": "Guardians of the Galaxy Vol. 2",
+            "date": "2017-05-05",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt2250912",
+            "type": "movie",
+            "name": "Spider-Man: Homecoming",
+            "date": "2017-07-07",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt4230076",
+            "type": "series",
+            "name": "The Defenders — Season 1",
+            "date": "2017-08-18",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt4154858",
+            "type": "series",
+            "name": "Inhumans — Season 1",
+            "date": "2017-09-29",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt3501632",
+            "type": "movie",
+            "name": "Thor: Ragnarok",
+            "date": "2017-11-03",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt5675620",
+            "type": "series",
+            "name": "The Punisher — Season 1",
+            "date": "2017-11-17",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt1236246",
+            "type": "series",
+            "name": "Runaways — Season 1",
+            "date": "2017-11-21",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt2364582",
+            "type": "series",
+            "name": "Agents of S.H.I.E.L.D. — Season 5",
+            "date": "2017-12-01",
+            "season": 5,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt1825683",
+            "type": "movie",
+            "name": "Black Panther",
+            "date": "2018-02-16",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt2357547",
+            "type": "series",
+            "name": "Jessica Jones — Season 2",
+            "date": "2018-03-08",
+            "season": 2,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt4154756",
+            "type": "movie",
+            "name": "Avengers: Infinity War",
+            "date": "2018-04-27",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt5614844",
+            "type": "series",
+            "name": "Cloak & Dagger — Season 1",
+            "date": "2018-06-07",
+            "season": 1,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt3322314",
+            "type": "series",
+            "name": "Luke Cage — Season 2",
+            "date": "2018-06-22",
+            "season": 2,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt5095030",
+            "type": "movie",
+            "name": "Ant-Man and the Wasp",
+            "date": "2018-07-06",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt3322310",
+            "type": "series",
+            "name": "Iron Fist — Season 2",
+            "date": "2018-09-07",
+            "season": 2,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt3322312",
+            "type": "series",
+            "name": "Daredevil — Season 3",
+            "date": "2018-10-19",
+            "season": 3,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt1236246",
+            "type": "series",
+            "name": "Runaways — Season 2",
+            "date": "2018-12-21",
+            "season": 2,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt5675620",
+            "type": "series",
+            "name": "The Punisher — Season 2",
+            "date": "2019-01-18",
+            "season": 2,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt4154664",
+            "type": "movie",
+            "name": "Captain Marvel",
+            "date": "2019-03-08",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt5614844",
+            "type": "series",
+            "name": "Cloak & Dagger — Season 2",
+            "date": "2019-04-04",
+            "season": 2,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt4154796",
+            "type": "movie",
+            "name": "Avengers: Endgame",
+            "date": "2019-04-26",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt2364582",
+            "type": "series",
+            "name": "Agents of S.H.I.E.L.D. — Season 6",
+            "date": "2019-05-10",
+            "season": 6,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt2357547",
+            "type": "series",
+            "name": "Jessica Jones — Season 3",
+            "date": "2019-06-14",
+            "season": 3,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt6320628",
+            "type": "movie",
+            "name": "Spider-Man: Far From Home",
+            "date": "2019-07-02",
+            "continuity": "MCU",
+            "phase": 3
+        },
+        {
+            "id": "tt1236246",
+            "type": "series",
+            "name": "Runaways — Season 3",
+            "date": "2019-12-13",
+            "season": 3,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt2364582",
+            "type": "series",
+            "name": "Agents of S.H.I.E.L.D. — Season 7",
+            "date": "2020-05-27",
+            "season": 7,
+            "continuity": "Marvel Television"
+        },
+        {
+            "id": "tt9140560",
+            "type": "series",
+            "name": "WandaVision — Season 1",
+            "date": "2021-01-15",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt9208876",
+            "type": "series",
+            "name": "The Falcon and the Winter Soldier — Season 1",
+            "date": "2021-03-19",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt9140554",
+            "type": "series",
+            "name": "Loki — Season 1",
+            "date": "2021-06-09",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt3480822",
+            "type": "movie",
+            "name": "Black Widow",
+            "date": "2021-07-09",
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt10168312",
+            "type": "series",
+            "name": "What If...? — Season 1",
+            "date": "2021-08-11",
+            "season": 1,
+            "continuity": "Multiverse Animation",
+            "phase": 4
+        },
+        {
+            "id": "tt9376612",
+            "type": "movie",
+            "name": "Shang-Chi and the Legend of the Ten Rings",
+            "date": "2021-09-03",
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt9032400",
+            "type": "movie",
+            "name": "Eternals",
+            "date": "2021-11-05",
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt10160804",
+            "type": "series",
+            "name": "Hawkeye — Season 1",
+            "date": "2021-11-24",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt10872600",
+            "type": "movie",
+            "name": "Spider-Man: No Way Home",
+            "date": "2021-12-17",
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt10234724",
+            "type": "series",
+            "name": "Moon Knight — Season 1",
+            "date": "2022-03-30",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt9419884",
+            "type": "movie",
+            "name": "Doctor Strange in the Multiverse of Madness",
+            "date": "2022-05-06",
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt10857160",
+            "type": "series",
+            "name": "Ms. Marvel — Season 1",
+            "date": "2022-06-08",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt10648342",
+            "type": "movie",
+            "name": "Thor: Love and Thunder",
+            "date": "2022-07-08",
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt13623148",
+            "type": "series",
+            "name": "I Am Groot — Season 1",
+            "date": "2022-08-10",
+            "season": 1,
+            "continuity": "MCU Animation",
+            "phase": 4
+        },
+        {
+            "id": "tt10857164",
+            "type": "series",
+            "name": "She-Hulk: Attorney at Law — Season 1",
+            "date": "2022-08-18",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt9114286",
+            "type": "movie",
+            "name": "Black Panther: Wakanda Forever",
+            "date": "2022-11-11",
+            "continuity": "MCU",
+            "phase": 4
+        },
+        {
+            "id": "tt13623136",
+            "type": "movie",
+            "name": "The Guardians of the Galaxy Holiday Special",
+            "date": "2022-11-25",
+            "continuity": "MCU Special",
+            "phase": 4
+        },
+        {
+            "id": "tt10954600",
+            "type": "movie",
+            "name": "Ant-Man and the Wasp: Quantumania",
+            "date": "2023-02-17",
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt6791350",
+            "type": "movie",
+            "name": "Guardians of the Galaxy Vol. 3",
+            "date": "2023-05-05",
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt13157618",
+            "type": "series",
+            "name": "Secret Invasion — Season 1",
+            "date": "2023-06-21",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt13623148",
+            "type": "series",
+            "name": "I Am Groot — Season 2",
+            "date": "2023-09-06",
+            "season": 2,
+            "continuity": "MCU Animation",
+            "phase": 5
+        },
+        {
+            "id": "tt9140554",
+            "type": "series",
+            "name": "Loki — Season 2",
+            "date": "2023-10-05",
+            "season": 2,
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt11290922",
+            "type": "movie",
+            "name": "The Marvels",
+            "date": "2023-11-10",
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt10168312",
+            "type": "series",
+            "name": "What If...? — Season 2",
+            "date": "2023-12-22",
+            "season": 2,
+            "continuity": "Multiverse Animation",
+            "phase": 5
+        },
+        {
+            "id": "tt13966962",
+            "type": "series",
+            "name": "Echo — Season 1",
+            "date": "2024-01-09",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt16026746",
+            "type": "series",
+            "name": "X-Men '97 — Season 1",
+            "date": "2024-03-20",
+            "season": 1,
+            "continuity": "Multiverse Animation"
+        },
+        {
+            "id": "tt6263850",
+            "type": "movie",
+            "name": "Deadpool & Wolverine",
+            "date": "2024-07-26",
+            "continuity": "MCU / Multiverse",
+            "phase": 5
+        },
+        {
+            "id": "tt15571732",
+            "type": "series",
+            "name": "Agatha All Along — Season 1",
+            "date": "2024-09-18",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt10168312",
+            "type": "series",
+            "name": "What If...? — Season 3",
+            "date": "2024-12-22",
+            "season": 3,
+            "continuity": "Multiverse Animation",
+            "phase": 5
+        },
+        {
+            "id": "tt16027074",
+            "type": "series",
+            "name": "Your Friendly Neighborhood Spider-Man — Season 1",
+            "date": "2025-01-29",
+            "season": 1,
+            "continuity": "Multiverse Animation",
+            "phase": 5
+        },
+        {
+            "id": "tt14513804",
+            "type": "movie",
+            "name": "Captain America: Brave New World",
+            "date": "2025-02-14",
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt18923754",
+            "type": "series",
+            "name": "Daredevil: Born Again — Season 1",
+            "date": "2025-03-04",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt20969586",
+            "type": "movie",
+            "name": "Thunderbolts*",
+            "date": "2025-05-02",
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt13623126",
+            "type": "series",
+            "name": "Ironheart — Season 1",
+            "date": "2025-06-24",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 5
+        },
+        {
+            "id": "tt10676052",
+            "type": "movie",
+            "name": "The Fantastic Four: First Steps",
+            "date": "2025-07-25",
+            "continuity": "MCU / Multiverse",
+            "phase": 6
+        },
+        {
+            "id": "tt13968252",
+            "type": "series",
+            "name": "Eyes of Wakanda — Season 1",
+            "date": "2025-08-01",
+            "season": 1,
+            "continuity": "MCU Animation",
+            "phase": 6
+        },
+        {
+            "id": "tt16027014",
+            "type": "series",
+            "name": "Marvel Zombies — Season 1",
+            "date": "2025-09-24",
+            "season": 1,
+            "continuity": "Multiverse Animation",
+            "phase": 6
+        },
+        {
+            "id": "tt21066182",
+            "type": "series",
+            "name": "Wonder Man — Season 1",
+            "date": "2026-01-27",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 6
+        },
+        {
+            "id": "tt18923754",
+            "type": "series",
+            "name": "Daredevil: Born Again — Season 2",
+            "date": "2026-03-24",
+            "season": 2,
+            "continuity": "MCU",
+            "phase": 6
+        },
+        {
+            "id": "tt36042156",
+            "type": "movie",
+            "name": "The Punisher: One Last Kill",
+            "date": "2026-05-12",
+            "continuity": "MCU Special",
+            "phase": 6
+        },
+        {
+            "id": "tt16026746",
+            "type": "series",
+            "name": "X-Men '97 — Season 2",
+            "date": "2026-07-01",
+            "season": 2,
+            "continuity": "Multiverse Animation"
+        },
+        {
+            "id": "tt22084616",
+            "type": "movie",
+            "name": "Spider-Man: Brand New Day",
+            "date": "2026-07-31",
+            "continuity": "MCU",
+            "phase": 6
+        },
+        {
+            "id": "tt23112594",
+            "type": "series",
+            "name": "VisionQuest — Season 1",
+            "date": "2026-10-13",
+            "season": 1,
+            "continuity": "MCU",
+            "phase": 6
+        },
+        {
+            "id": "tt21357150",
+            "type": "movie",
+            "name": "Avengers: Doomsday",
+            "date": "2026-12-18",
+            "continuity": "MCU",
+            "phase": 6
+        }
+    ]
+}
